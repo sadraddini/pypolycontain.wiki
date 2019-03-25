@@ -3,7 +3,7 @@ Welcome to the **pypolycontain** wiki!
 # H-Polytopes
 A H-polytope is defined as:
 
-<img src="http://www.sciweavers.org/tex2img.php?eq=%5Cmathbb%7BP%7D%3D%5C%7B%20x%20%5Cin%20%5Cmathbb%7BR%7D%5En%20%7C%20Hx%20%5Cle%20h%5C%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=modern&edit=0" align="center" border="0" alt="\mathbb{P}=\{ x \in \mathbb{R}^n | Hx \le h\}" width="164" height="19" />
+<img src="http://www.sciweavers.org/tex2img.php?eq=%5Cmathbb%7BP%7D%3D%5C%7Bx%20%5Cin%20%5Cmathbb%7BR%7D%5En%20%7C%20Hx%20%5Cle%20h%5C%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=modern&edit=0" align="center" border="0" alt="\mathbb{P}=\{x \in \mathbb{R}^n | Hx \le h\}" width="164" height="19" />
 
 where **H** and **h** define the hyperplanes of the polytope.
 
